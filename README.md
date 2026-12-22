@@ -30,7 +30,7 @@
 The **Helios-140** is an ambitious Jet-engine project, combining Axial Compressors with a centrifugal Impeller.
 
 * **Total Engine Diameter:** 140mm (14cm)
-* **Total Mass:**4.2-4.8 kg (goal)
+* **Total Mass:** 4.2-4.8 kg (goal)
 * **RPM:** 80,000 RPM (max goal)
 * **OPR (Operating Pressure Ratio):** 5.6:1 - 8.6:1 
 * **Flow rate:**
