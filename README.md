@@ -19,7 +19,7 @@
 </p>
 <br>
 
-> **Project Status:** Work going on
+> **Project Status:** Work going on    
 > **CAD Platform:** Autodesk Fusion 360  
 > **Development Pipeline:** [Hack Club Coral](https://coral.hackclub.com/projects/797)  
 > **Design Time Investment:** Work going on
