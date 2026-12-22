@@ -4,7 +4,7 @@
 </h1><br>
 
 <h4 align="center">
-  <b>Jetnein</b>
+  <b>First 400-500N class Jet-engine, using Axial and Centrifugal compressors</b>
 </h4>
 <p align="center">
   <a href="#technical-specifications">Technical Specifications</a> •
@@ -25,3 +25,4 @@
 > **Design Time Investment:** Work going on
 
 ---
+## Technical specifications 
